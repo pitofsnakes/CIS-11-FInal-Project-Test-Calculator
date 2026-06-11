@@ -4,7 +4,7 @@ File Name: TESTCALC.asm
 
 Development Team: Calc is short for Calculator
 
-Team Members: Irving Gonzalez, Augustin Taupin, and David Morales
+Team Members: Irving Gonzalez, Agustin Tapia, and David Morales
 
 --Project Overview
 
